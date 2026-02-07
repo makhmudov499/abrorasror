@@ -1,0 +1,24 @@
+.section2{
+    display: flex;
+    padding: 112px 0px 112px 0px;
+    justify-content: center;
+    gap: 100px;
+    background-color: #F9FAFB;
+
+}
+.section2 .text1{
+    width: 512px;
+    height: 198px;
+    border-radius: 16px;
+    align-items: center;
+    text-align: center;
+    align-content: center;
+    border: 1px solid #F9FAFB;
+}
+.text1 div{
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    justify-content: center;
+    padding-top: 60px;
+}

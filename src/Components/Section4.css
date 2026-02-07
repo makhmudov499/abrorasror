@@ -1,0 +1,43 @@
+.section4{
+    width: 100%;
+    height: 640px;
+    align-content: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 200px 120px;
+}
+.sec4text h4{
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: #FDB0AB;
+    background-color: #142A31;
+    width: 238px;
+    text-align: center;
+    height: 24px;
+    border-radius: 5px;
+}
+.sec4text h2{
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 0%;
+    color: #142A31;
+    padding-top: 40px;
+}
+.sec4text p{
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24.36px;
+    letter-spacing: 0%;
+    color: #142A31;
+    padding-top: 40px;
+}

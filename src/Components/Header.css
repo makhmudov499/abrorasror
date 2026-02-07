@@ -1,0 +1,35 @@
+.header{
+    display: flex;
+    padding: 15px 80px;
+    justify-content: space-between;
+}
+.header ul{
+    display: flex;
+    align-items: center;
+    gap:32px;
+}
+.header ul li{
+    list-style: none; 
+}
+.header ul li a{
+    text-decoration: none;
+    color: #142A31;
+}
+.header button{
+    width: 185px;
+    height: 52px;
+    border-radius: 128px;
+    background-color: #FDB0AB;
+    border: none;
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    line-height: 22.8px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+}
+.header ul img{
+    padding-right: 40px;
+}
